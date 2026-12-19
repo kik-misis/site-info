@@ -1,9 +1,9 @@
 ---
 title: Научные направления
 taxonomy:
-	category: научная работа
+    category: научная работа
 process:
-	twig: true
+    twig: true
 ---
 
 ## Научные направления

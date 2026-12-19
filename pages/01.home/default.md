@@ -2,6 +2,7 @@
 title: Home
 body_classes: 'title-center title-h1h2'
 published: false
+visible: false
 ---
 
 # Say Hello to Grav 2.0!
